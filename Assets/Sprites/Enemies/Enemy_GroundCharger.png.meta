@@ -1,0 +1,360 @@
+fileFormatVersion: 2
+guid: eca679fe60b40a84f99916ac436a4bab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5578987610527856597
+    second: Enemy_GroundCharger_0
+  - first:
+      213: -4065971218018209754
+    second: Enemy_GroundCharger_1
+  - first:
+      213: 4252802460743977239
+    second: Enemy_GroundCharger_2
+  - first:
+      213: -5293761136192677595
+    second: Enemy_GroundCharger_3
+  - first:
+      213: 4842258174884338074
+    second: Enemy_GroundCharger_4
+  - first:
+      213: 1690723727836012267
+    second: Enemy_GroundCharger_5
+  - first:
+      213: -4208986573416997424
+    second: Enemy_GroundCharger_6
+  - first:
+      213: 4849582974168411221
+    second: Enemy_GroundCharger_7
+  - first:
+      213: -6632125894760046617
+    second: Enemy_GroundCharger_8
+  - first:
+      213: 785821402291388572
+    second: Enemy_GroundCharger_9
+  - first:
+      213: 3992646681328287526
+    second: Enemy_GroundCharger_10
+  - first:
+      213: -7484865354616239873
+    second: Enemy_GroundCharger_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 165
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 537
+        width: 239
+        height: 169
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b288e24b3547392b0800000000000000
+      internalID: -5578987610527856597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_1
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 537
+        width: 241
+        height: 169
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620ff0b38b4c297c0800000000000000
+      internalID: -4065971218018209754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_2
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 539
+        width: 240
+        height: 167
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7194d844e4df40b30800000000000000
+      internalID: 4252802460743977239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_3
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 538
+        width: 240
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529977f4b48c886b0800000000000000
+      internalID: -5293761136192677595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 279
+        width: 229
+        height: 184
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9956b89728233340800000000000000
+      internalID: 4842258174884338074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_5
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 280
+        width: 235
+        height: 159
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee5dfac548a67710800000000000000
+      internalID: 1690723727836012267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 29
+        width: 281
+        height: 172
+      alignment: 9
+      pivot: {x: 0.5, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd571bf20da695c0800000000000000
+      internalID: -4208986573416997424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_7
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 29
+        width: 347
+        height: 172
+      alignment: 9
+      pivot: {x: 0.58, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55c2714550e2d4340800000000000000
+      internalID: 4849582974168411221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enemy_GroundCharger_8
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 29
+        width: 346
+        height: 172
+      alignment: 9
+      pivot: {x: 0.58, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef582123a4f5f3a0800000000000000
+      internalID: -6632125894760046617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cf03a74e291a62c468f94cd681850dea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Enemy_GroundCharger_0: -5578987610527856597
+      Enemy_GroundCharger_1: -4065971218018209754
+      Enemy_GroundCharger_2: 4252802460743977239
+      Enemy_GroundCharger_3: -5293761136192677595
+      Enemy_GroundCharger_4: 4842258174884338074
+      Enemy_GroundCharger_5: 1690723727836012267
+      Enemy_GroundCharger_6: -4208986573416997424
+      Enemy_GroundCharger_7: 4849582974168411221
+      Enemy_GroundCharger_8: -6632125894760046617
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
